@@ -21,7 +21,7 @@
             border-bottom: 5px solid #E9EDC9; /* Sage Green */
             margin-bottom: 40px;
         }
-        h1 { color: #ffffff; margin: 0; font-size: 2.8em; text-shadow: 1px 1px 3px rgba(0,0,0,0.1); }
+        h1 { color: #ffffff; margin: 0; font-size: 2.5em; text-shadow: 1px 1px 3px rgba(0,0,0,0.1); }
         .tagline { color: #444; font-weight: 500; margin-top: 10px; }
         
         .video-container {
@@ -34,13 +34,16 @@
             border: 1px solid #eee;
         }
 
+        /* 9:16 Aspect Ratio for YouTube Shorts */
         .video-wrapper {
             position: relative;
-            padding-bottom: 56.25%;
+            padding-bottom: 177.77%; /* Vertical 9:16 ratio */
             height: 0;
             overflow: hidden;
             border-radius: 12px;
             background: #000;
+            max-width: 350px; /* Limits width so it doesn't look huge on desktop */
+            margin: 0 auto;
         }
         .video-wrapper iframe {
             position: absolute;
@@ -91,7 +94,6 @@
             transition: transform 0.2s ease;
             box-shadow: 0 4px 10px rgba(0,0,0,0.1);
         }
-        .cta-button:hover { transform: scale(1.05); }
 
         footer {
             text-align: center;
@@ -121,17 +123,17 @@
             allowfullscreen>
         </iframe>
     </div>
-    <p style="margin-top: 20px; color: #666;">A guided tour of how Sign & Says helps facilitate nonverbal communication through technology and design.</p>
+    <p style="margin-top: 20px; color: #666;">A guided tour of how Sign & Says helps facilitate nonverbal communication.</p>
 </section>
 
 <section class="support-grid">
     <div class="support-card">
         <h3>Communication Tools</h3>
-        <p>Access <strong>PECS</strong> icons to build sentences and <strong>ASL</strong> cards to practice signs with high-quality visual guides.</p>
+        <p>Access <strong>PECS</strong> icons to build sentences and <strong>ASL</strong> cards to practice signs with visual guides.</p>
     </div>
     <div class="support-card">
         <h3>Caregiver Profiles</h3>
-        <p>Build and share a comprehensive <strong>Care Card</strong> to help teachers, therapists, and family understand unique needs at a glance.</p>
+        <p>Build and share a comprehensive <strong>Care Card</strong> to help others understand your loved one's unique needs.</p>
     </div>
 </section>
 
