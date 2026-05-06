@@ -11,7 +11,7 @@
             color: #444;
             max-width: 800px;
             margin: 0 auto;
-            padding: 0 0 40px 0;
+            padding: 0 0 20px 0;
             background-color: #fcfcfc;
         }
         header {
@@ -19,30 +19,29 @@
             padding: 60px 20px;
             background-color: #BDE0FE; /* Sky Blue */
             border-bottom: 5px solid #E9EDC9; /* Sage Green */
-            margin-bottom: 40px;
         }
-        h1 { color: #ffffff; margin: 0; font-size: 2.5em; text-shadow: 1px 1px 3px rgba(0,0,0,0.1); }
-        .tagline { color: #444; font-weight: 500; margin-top: 10px; }
+        h1 { color: #ffffff; margin: 0; font-size: 2.5em; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); }
+        .tagline { color: #444; font-style: italic; margin-top: 10px; }
         
         .video-container {
             background: white;
-            border-radius: 20px;
-            padding: 25px;
-            margin: 0 20px 30px 20px;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 30px 20px;
             text-align: center;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
             border: 1px solid #eee;
         }
 
-        /* 9:16 Aspect Ratio for YouTube Shorts */
+        /* Reverted to 16:9 Aspect Ratio for Standard YouTube Video */
         .video-wrapper {
             position: relative;
-            padding-bottom: 177.77%; /* Vertical 9:16 ratio */
+            padding-bottom: 56.25%; /* Standard widescreen ratio */
             height: 0;
             overflow: hidden;
             border-radius: 12px;
             background: #000;
-            max-width: 350px; /* Limits width so it doesn't look huge on desktop */
+            width: 100%; /* Spans the container width */
             margin: 0 auto;
         }
         .video-wrapper iframe {
@@ -53,7 +52,7 @@
             height: 100%;
         }
         
-        h2 { color: #DDB892; font-size: 1.8em; }
+        h2 { color: #DDB892; } /* Sand */
 
         .support-grid {
             display: grid;
@@ -66,43 +65,33 @@
         }
         .support-card {
             background: white;
-            padding: 25px;
-            border-radius: 15px;
-            border-top: 6px solid #E9EDC9; /* Sage Green */
-            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #e0e0e0;
+            border-top: 5px solid #E9EDC9; /* Sage Green */
         }
-        .support-card h3 { color: #F4CA85; margin-top: 0; font-size: 1.4em; }
+        .support-card h3 { color: #F4CA85; margin-top: 0; } /* Muted Orange */
         
-        .cta-section {
-            text-align: center;
-            margin: 50px 20px;
-            padding: 40px;
-            background-color: #ffffff;
-            border-radius: 20px;
-            border: 2px dashed #BDE0FE;
-        }
-
         .cta-button {
             display: inline-block;
             background-color: #ECD7F7; /* Lavender */
             color: #444;
-            padding: 15px 35px;
+            padding: 12px 25px;
             text-decoration: none;
             border-radius: 30px;
             font-weight: bold;
             margin-top: 20px;
-            transition: transform 0.2s ease;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
         }
-
         footer {
             text-align: center;
-            margin-top: 60px;
+            margin-top: 50px;
             padding: 20px;
+            border-top: 1px solid #eee;
             font-size: 0.9em;
             color: #888;
         }
-        a { color: #DDB892; text-decoration: none; font-weight: 600; }
+        a { color: #DDB892; text-decoration: none; }
     </style>
 </head>
 <body>
@@ -123,7 +112,7 @@
             allowfullscreen>
         </iframe>
     </div>
-    <p style="margin-top: 20px; color: #666;">A guided tour of how Sign & Says helps facilitate nonverbal communication.</p>
+    <p style="margin-top: 15px;">A guided tour of how Sign & Says helps facilitate nonverbal communication.</p>
 </section>
 
 <section class="support-grid">
@@ -137,7 +126,7 @@
     </div>
 </section>
 
-<section class="cta-section">
+<section style="text-align: center; margin-top: 40px; padding: 0 20px;">
     <h2>Need Assistance?</h2>
     <p>Have questions or feedback about the app? We'd love to hear from you.</p>
     <a href="mailto:courcollabs@gmail.com" class="cta-button">Contact Support</a>
