@@ -23,12 +23,30 @@
         .tagline { color: #666; font-style: italic; }
         
         .video-container {
-            background: #eee;
+            background: white;
             border-radius: 15px;
             padding: 20px;
             margin: 30px 0;
             text-align: center;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+        }
+
+        /* 16:9 Aspect Ratio for Standard YouTube Video */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            background: #000;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
         }
         
         .support-grid {
@@ -36,6 +54,9 @@
             grid-template-columns: 1fr 1fr;
             gap: 20px;
             margin-top: 30px;
+        }
+        @media (max-width: 600px) {
+            .support-grid { grid-template-columns: 1fr; }
         }
         .support-card {
             background: white;
@@ -58,9 +79,12 @@
         footer {
             text-align: center;
             margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
             font-size: 0.9em;
             color: #888;
         }
+        a { color: #007AFF; text-decoration: none; }
     </style>
 </head>
 <body>
@@ -71,41 +95,38 @@
 </header>
 
 <section class="video-container">
-    <h2>See it in Action</h2>
-    <video width="100%" max-width="300" controls poster="demo-thumbnail.png">
-        <source src="Sign_Says_Demo.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-    <p>Watch our quick walkthrough of the Speak, Sign, and Profile features.</p>
+    <h2>App Walkthrough</h2>
+    <div class="video-wrapper">
+        <iframe 
+            src="https://www.youtube.com/embed/ld9XMSFPDOY" 
+            title="Sign & Says App Demo" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <p style="margin-top: 15px;">A guided tour of how Sign & Says helps facilitate nonverbal communication.</p>
 </section>
 
 <section class="support-grid">
     <div class="support-card">
-        <h3>How to use PECS</h3>
-        <p>Go to the <strong>Speak</strong> focus. Tap icons to build sentences like "I want bubbles." Use the plus icon to add your own custom images.</p>
+        <h3>Communication Tools</h3>
+        <p>Access <strong>PECS</strong> icons to build sentences and <strong>ASL</strong> cards to practice signs with visual guides.</p>
     </div>
     <div class="support-card">
-        <h3>Practicing ASL</h3>
-        <p>Select the <strong>Sign</strong> focus to view illustrated ASL signs. Each card includes a demonstration to help you practice with your loved one.</p>
-    </div>
-    <div class="support-card">
-        <h3>The Care Card</h3>
-        <p>In the <strong>Profile</strong> section, you can create a detailed profile of triggers, fixations, and goals. Export this as a PDF to share with teachers or therapists.</p>
-    </div>
-    <div class="support-card">
-        <h3>Troubleshooting</h3>
-        <p>If audio is not playing, ensure your device's "Silent Mode" is off and the volume is turned up.</p>
+        <h3>Caregiver Profiles</h3>
+        <p>Build and share a comprehensive <strong>Care Card</strong> to help others understand your loved one's unique needs.</p>
     </div>
 </section>
 
 <section style="text-align: center; margin-top: 40px;">
-    <h2>Still need help?</h2>
-    <p>We're here to support your communication journey.</p>
-    <a href="mailto:courcollabs@gmail.com" class="cta-button">Email Support</a>
+    <h2>Need Assistance?</h2>
+    <p>Have questions or feedback about the app? We'd love to hear from you.</p>
+    <a href="mailto:courcollabs@gmail.com" class="cta-button">Contact Support</a>
 </section>
 
 <footer>
-    <p>&copy; 2026 Sign & Says | <a href="privacy.html">Privacy Policy</a></p>
+    <p>&copy; 2026 Sign & Says | <a href="https://courcollabs.com/">Official Website</a></p>
 </footer>
 
 </body>
